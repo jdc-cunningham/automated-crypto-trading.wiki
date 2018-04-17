@@ -5,6 +5,10 @@ Not really sure how this works right now, but I do want to put some notes in wit
 I'm not sure if it's not cool to use this format but I'm going to put all the dates here and links to the blogs in descending chronological order.
 
 ***
+**04/17/2018**
+### [04 Automated Crypto Trading — Python and GDAX websocket, starting to look over indicators](https://medium.com/@jdc_cunningham/04-automated-crypto-trading-python-and-gdax-websocket-starting-to-look-over-indicators-f1d53d000ce3)
+
+***
 **03/27/2018**
 
 ### [03 Auto Crypto Trading Bot — GDAX API Websocket](https://medium.com/@jdc_cunningham/03-auto-crypto-trading-bot-gdax-api-websocket-5cf3f2003974)
