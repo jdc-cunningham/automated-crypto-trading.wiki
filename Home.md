@@ -16,7 +16,8 @@ Got a source of data that is almost real time or pretty fast anyway through GDAX
 
 [Relevant code](https://github.com/jdc-cunningham/automated-crypto-trading/tree/master/ver_1)
 
-**02/24/2018** ### [01 Automated Micro Cryptocurrency Trading](https://medium.com/@jdc_cunningham/01-automated-micro-cryptocurrency-trading-f31cd85ab16e)
+### [01 Automated Micro Cryptocurrency Trading](https://medium.com/@jdc_cunningham/01-automated-micro-cryptocurrency-trading-f31cd85ab16e)
+**02/24/2018**
 
 Figured out how to work with ShapeShift to trade, with a deposit address, got stuck on the programmable wallet part
 
